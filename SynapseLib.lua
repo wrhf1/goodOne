@@ -832,8 +832,6 @@ SynapseLib.getproximitypromptduration = getproximitypromptduration or function(_
     return _3_am_gang.HoldDuration 
 end
 SynapseLib.getsimulationradius = getsimulationradius or function(...)
-local AssetQualityService = game:GetService("AssetQualityService")
-local EncodingService = game:GetService("EncodingService")
     local LocalPlayer = game:GetService("Players")
     local Character = LocalPlayer and LocalPlayer.Character or LocalPlayer.CharacterAdded:Wait()
     local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
