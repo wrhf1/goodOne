@@ -11,7 +11,7 @@ SynapseLib.request = request
 SynapseLib.queue_on_teleport = queueonteleport or queue_on_teleport
 SynapseLib.http_request = http_request or function(...) 
 local url = ... 
-assert(typeof(url) == "string","Expected String got ",typeof(url)) 
+assert(typeof(url) == "string","Expected String") 
 assert(string.find(url,"https://",1,true) == 1,"Invalid Protocol") 
 return game:HttpGet(url) end 
 SynapseLib.Drawing = Drawing 
@@ -1463,9 +1463,8 @@ SynapseLib.Regex = {
     end,
 
 }
-
-
 getgenv().syn = SynapseLib
 getfenv().syn = SynapseLib
 syn = SynapseLib
+return SynapseLib
 
